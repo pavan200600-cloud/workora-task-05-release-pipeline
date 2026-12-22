@@ -86,3 +86,17 @@ Expected `/version` output after rollback: `v1.1.0`.
 - `v1.2.0` - Second release with an updated app message. Same pipeline,
   `/version` shows `v1.2.0`. If it fails, roll back to `v1.1.0` using
   the rollback plan above.
+<!-- TASK5-SCREENSHOTS -->
+## Verification Screenshots
+
+Both released images pulled from GHCR and running:
+
+![Both versions](screenshots/01-both-versions.png)
+
+`/version` page of the v1.2.0 image:
+
+![Version browser](screenshots/02-version-browser.png)
+
+Rollback proof, back to v1.1.0 on the same port:
+
+![Rollback proof](screenshots/03-rollback-proof.png)

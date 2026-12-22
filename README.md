@@ -77,3 +77,12 @@ Expected `/version` output after rollback: `v1.1.0`.
 - Publishing images with the built-in `GITHUB_TOKEN`
 - Passing the version into the image so `/version` proves what is running
 - Rollback by re-running the previous image tag
+<!-- TASK5-RELEASE-NOTES -->
+## Release notes
+
+- `v1.1.0` - First release. GitHub Actions builds the Docker image and
+  publishes it to GHCR with the version tag and `latest`. `/version`
+  shows `v1.1.0`.
+- `v1.2.0` - Second release with an updated app message. Same pipeline,
+  `/version` shows `v1.2.0`. If it fails, roll back to `v1.1.0` using
+  the rollback plan above.

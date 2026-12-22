@@ -8,7 +8,7 @@ APP_VERSION = os.environ.get("APP_VERSION", "dev")
 def home():
     return jsonify(
         app="Workora Task 5 - Release Pipeline App",
-        message="Released with GitHub Actions to GitHub Container Registry",
+        message="Released with GitHub Actions to GitHub Container Registry - v1.2.0 update",
         version=APP_VERSION,
     )
 
